@@ -115,8 +115,6 @@ export default defineConfig(
                     internalPattern: [
             '^/',
             '^@components/',
-            '^@contexts/',
-            '^@hooks/',
             '^@pages/',
             '^@services/',
             '^@utils/',

@@ -71,6 +71,7 @@ export const BurgerConstructor = (): React.JSX.Element => {
     <section className={styles.burger_constructor} aria-label="Конструктор бургера">
       <div
         ref={dropAreaRef}
+        data-testid="constructor-drop-area"
         className={`${styles.drop_area} ${isOver ? styles.drop_area_hovered : ''}`}
       >
         {bun ? (

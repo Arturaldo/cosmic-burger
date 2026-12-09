@@ -39,7 +39,14 @@ export const Modal = ({ title, onClose, children }: TModalProps): React.JSX.Elem
               {title}
             </h2>
           )}
-          <CloseIcon type="primary" onClick={onClose} />
+          <button
+            type="button"
+            className={styles.close_button}
+            aria-label="Закрыть"
+            onClick={onClose}
+          >
+            <CloseIcon type="primary" />
+          </button>
         </header>
         {children}
       </div>
