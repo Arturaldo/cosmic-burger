@@ -27,3 +27,11 @@
 .modal_title {
   margin-right: auto;
 }
+
+.close_button {
+  display: flex;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
